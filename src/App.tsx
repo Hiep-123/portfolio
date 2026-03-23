@@ -10,7 +10,7 @@ function App() {
     {
       title: "Car Rental Management System",
       description:
-        "A comprehensive web application for managing car rental operations...",
+        "A comprehensive web application for managing car rental operations, including booking, inventory, and user management.",
       techStack: ["ReactJS", "TypeScript", "TailwindCSS", "REST API"],
       imageUrl: "https://images.unsplash.com/photo-1699423957878-bff709d3dd4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYXIlMjByZW50YWwlMjBkYXNoYm9hcmQlMjBpbnRlcmZhY2V8ZW58MXx8fHwxNzc0MjUwOTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       demoUrl: "#",
@@ -19,14 +19,8 @@ function App() {
     {
       title: "Realtime Tracking Web Application",
       description:
-        "Real-time location tracking system with live map updates...",
-      techStack: [
-        "ReactJS",
-        "JavaScript",
-        "Bootstrap",
-        "REST API",
-        "WebSocket",
-      ],
+        "Real-time location tracking system with live map updates, WebSocket integration, and user notifications.",
+      techStack: ["ReactJS", "JavaScript", "Bootstrap", "REST API", "WebSocket"],
       imageUrl: "https://images.unsplash.com/photo-1586449480584-34302e933441?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZWFsLXRpbWUlMjB0cmFja2luZyUyMG1hcCUyMGFwcGxpY2F0aW9ufGVufDF8fHx8MTc3NDI1MDk1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       demoUrl: "#",
       githubUrl: "https://github.com/Hiep-123/chat-real-time",
@@ -34,7 +28,12 @@ function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 via-white to-indigo-50">
+    <div className="
+      min-h-screen 
+      bg-gradient-to-br from-gray-950 via-gray-900 to-indigo-950/60 
+      text-gray-100 
+      transition-colors duration-300
+    ">
       <Hero />
       <About />
       <Projects projects={projects} />

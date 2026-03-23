@@ -1,37 +1,39 @@
 import { Card, CardContent } from "../ui/card";
 import { Mail, Github, Phone, ExternalLink } from "lucide-react";
-import { motion } from "motion/react";
+import { motion } from "framer-motion";
 
 export default function Contact() {
     return (
-        <section id="contact" className="py-20 px-4 bg-white">
+        <section id="contact" className="py-20 px-4 bg-transparent">
             <div className="max-w-5xl mx-auto">
                 <motion.h2
-                    className="text-4xl font-bold mb-12 text-center text-gray-900"
-                    initial={{ opacity: 0, y: 20 }}
+                    className="text-4xl md:text-5xl font-bold mb-12 text-center text-white tracking-tight"
+                    initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    transition={{ duration: 0.5 }}
+                    transition={{ duration: 0.7 }}
                 >
                     Get In Touch
                 </motion.h2>
+
                 <div className="grid md:grid-cols-3 gap-6">
+                    {/* Email Card */}
                     <motion.div
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.5, delay: 0.1 }}
-                        whileHover={{ y: -4 }}
+                        transition={{ duration: 0.7, delay: 0.1 }}
+                        whileHover={{ y: -6, scale: 1.03 }}
                     >
-                        <Card className="bg-white border-indigo-200 hover:border-indigo-400 transition-all shadow-md hover:shadow-xl">
-                            <CardContent className="p-6 text-center space-y-3">
-                                <div className="inline-flex p-3 bg-indigo-100 rounded-xl">
-                                    <Mail className="w-6 h-6 text-indigo-600" />
+                        <Card className="backdrop-blur-xl bg-black/30 border border-white/10 rounded-3xl shadow-2xl hover:shadow-cyan-500/20 hover:border-cyan-500/30 transition-all duration-300">
+                            <CardContent className="p-6 text-center space-y-4">
+                                <div className="inline-flex p-4 bg-cyan-900/40 rounded-2xl shadow-lg shadow-cyan-500/20">
+                                    <Mail className="w-8 h-8 text-cyan-400" />
                                 </div>
-                                <h3 className="font-semibold text-lg text-gray-900">Email</h3>
+                                <h3 className="font-semibold text-xl text-white">Email</h3>
                                 <a
-                                    href="#"
-                                    className="text-gray-600 hover:text-indigo-600 transition-colors block"
+                                    href="mailto:buithanhhiep28@gmail.com"
+                                    className="text-gray-300 hover:text-cyan-400 transition-colors block text-lg font-medium"
                                 >
                                     buithanhhiep28@gmail.com
                                 </a>
@@ -39,48 +41,50 @@ export default function Contact() {
                         </Card>
                     </motion.div>
 
+                    {/* GitHub Card */}
                     <motion.div
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.5, delay: 0.2 }}
-                        whileHover={{ y: -4 }}
+                        transition={{ duration: 0.7, delay: 0.2 }}
+                        whileHover={{ y: -6, scale: 1.03 }}
                     >
-                        <Card className="bg-white border-indigo-200 hover:border-indigo-400 transition-all shadow-md hover:shadow-xl">
-                            <CardContent className="p-6 text-center space-y-3">
-                                <div className="inline-flex p-3 bg-indigo-100 rounded-xl">
-                                    <Github className="w-6 h-6 text-indigo-600" />
+                        <Card className="backdrop-blur-xl bg-black/30 border border-white/10 rounded-3xl shadow-2xl hover:shadow-purple-500/20 hover:border-purple-500/30 transition-all duration-300">
+                            <CardContent className="p-6 text-center space-y-4">
+                                <div className="inline-flex p-4 bg-purple-900/40 rounded-2xl shadow-lg shadow-purple-500/20">
+                                    <Github className="w-8 h-8 text-purple-400" />
                                 </div>
-                                <h3 className="font-semibold text-lg text-gray-900">GitHub</h3>
+                                <h3 className="font-semibold text-xl text-white">GitHub</h3>
                                 <a
                                     href="https://github.com/Hiep-123"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-gray-600 hover:text-indigo-600 transition-colors flex items-center justify-center gap-1"
+                                    className="text-gray-300 hover:text-purple-400 transition-colors flex items-center justify-center gap-2 text-lg font-medium"
                                 >
                                     Hiep-123
-                                    <ExternalLink className="w-3 h-3" />
+                                    <ExternalLink className="w-5 h-5" />
                                 </a>
                             </CardContent>
                         </Card>
                     </motion.div>
 
+                    {/* Phone Card */}
                     <motion.div
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.5, delay: 0.3 }}
-                        whileHover={{ y: -4 }}
+                        transition={{ duration: 0.7, delay: 0.3 }}
+                        whileHover={{ y: -6, scale: 1.03 }}
                     >
-                        <Card className="bg-white border-indigo-200 hover:border-indigo-400 transition-all shadow-md hover:shadow-xl">
-                            <CardContent className="p-6 text-center space-y-3">
-                                <div className="inline-flex p-3 bg-indigo-100 rounded-xl">
-                                    <Phone className="w-6 h-6 text-indigo-600" />
+                        <Card className="backdrop-blur-xl bg-black/30 border border-white/10 rounded-3xl shadow-2xl hover:shadow-cyan-500/20 hover:border-cyan-500/30 transition-all duration-300">
+                            <CardContent className="p-6 text-center space-y-4">
+                                <div className="inline-flex p-4 bg-cyan-900/40 rounded-2xl shadow-lg shadow-cyan-500/20">
+                                    <Phone className="w-8 h-8 text-cyan-400" />
                                 </div>
-                                <h3 className="font-semibold text-lg text-gray-900">Phone</h3>
+                                <h3 className="font-semibold text-xl text-white">Phone</h3>
                                 <a
-                                    href="#"
-                                    className="text-gray-600 hover:text-indigo-600 transition-colors block"
+                                    href="tel:0347706335"
+                                    className="text-gray-300 hover:text-cyan-400 transition-colors block text-lg font-medium"
                                 >
                                     0347706335
                                 </a>
