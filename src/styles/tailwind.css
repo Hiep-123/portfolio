@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Nếu bạn muốn tự động khai thác file bằng meta source, bạn có thể dùng cấu hình Vite/Tailwind, không cần @source trong CSS */
